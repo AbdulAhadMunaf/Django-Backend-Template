@@ -2,7 +2,6 @@ from django.contrib.auth.password_validation import validate_password
 from rest_framework import serializers
 
 from apps.users.models import User
-from apps.users.choices import UserGroupChoices
 
 
 class ChangePasswordSerializer(serializers.Serializer):
@@ -53,9 +52,7 @@ class UserRetrieveSerializer(serializers.ModelSerializer):
         data = super().to_representation(instance)
         groups = data.get("groups")
 
-        group = None
         if len(groups) > 0:
-            group = groups[0]
-
+            groups[0]
 
         return data

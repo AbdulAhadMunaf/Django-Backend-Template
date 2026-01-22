@@ -37,4 +37,3 @@ file = openapi.Parameter(
     type=openapi.TYPE_FILE,
     required=True,
 )
-
